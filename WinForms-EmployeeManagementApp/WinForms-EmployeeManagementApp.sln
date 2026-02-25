@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WinForms-EmployeeManagementApp", "WinForms-EmployeeManagementApp.csproj", "{D6A3CD8F-9146-4C81-AFA9-2F372EF6D2DB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D6A3CD8F-9146-4C81-AFA9-2F372EF6D2DB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D6A3CD8F-9146-4C81-AFA9-2F372EF6D2DB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D6A3CD8F-9146-4C81-AFA9-2F372EF6D2DB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D6A3CD8F-9146-4C81-AFA9-2F372EF6D2DB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {19FBAFDF-0A9F-4DC3-80FB-C9A341717C81}
+	EndGlobalSection
+EndGlobal
